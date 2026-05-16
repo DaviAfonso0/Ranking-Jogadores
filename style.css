@@ -105,15 +105,16 @@ input[type='button']:hover{
 @media (max-width: 1200px){
     main{
         grid-template-columns: 1fr;
-        row-gap: 20px;
+        row-gap: 20px
     }
     section{
-        width: 350px;
+        width: 320px;
+        padding: 20px;
     }
 
     input[type='button']{
-        width: 100px;
-        font-size: 1rem;
+        width: 90px;
+        font-size: 0.9rem;
     }
     
 }
