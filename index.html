@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ranking de Jogadores</title>
+</head>
+<body>
+    <header>
+        <h1>Sistema de Ranking de Jogadores</h1>
+    </header>
+    <main>
+        <section>
+            <div>
+                <label for="i-name">
+                    Nome do Jogador:
+                </label>
+                <input type="text" name="nome-jogador" id="i-name" autofocus>
+            </div>
+            <div>
+                <label for="i-quanti-vito">
+                    Quantidade de Vitórias:
+                </label>
+                <input type="number" name="quantidade-vitorias" id="i-quanti-vito">
+            </div>
+            <div>
+                <label for="i-quanti-de">
+                    Quantidade de Derrotas:
+                </label>
+                <input type="number" name="quantidade-derrotas" id="i-quanti-de">
+            </div>
+            <div class="prim">
+                <input type="button" value="Cadastrar" id="button-cad">
+                <input type="button" value="Jogadores" id="button-jogadores">
+                <input type="button" value="Limpar" id="limpar">
+            </div>
+            <div class="prim">
+                <input type="button" value="MVP" id="button-mvp">
+                <input type="button" value="Partidas" id="button-mais">
+                <input type="button" value="Vitórias" id="button-vitorias">
+            </div>
+            <div class="busca">
+                <label for="i-bucas-nome">Digite o nome do jogador a ser buscado:</label>
+                <input type="text" name="busca-nome" id="i-bucas-nome">
+                <input type="button" value="Buscar" class="button-buscar">
+            </div>
+            <div class="busca">
+                <label for="busca-remove">Digite o nome do jogador a ser removido:</label>
+                <input type="text" name="busca-remove" id="busca-remove">
+                <input type="button" value="Excluir" class="button-remove">
+            </div>
+            <div id="resultado">
+            </div>
+        </section>
+        <section id="ranking">
+            <div id="resultado-rank">
+                <h2>Ranking </h2>
+                <div id="rank">
+                    Sem Players no Momento
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
